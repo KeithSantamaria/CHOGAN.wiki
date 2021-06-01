@@ -8,3 +8,12 @@ For frontend, run NPM install in your terminal of choice in the project director
 
 ## Backend
 For backend, run each individual main in ProjectService, UserService, and GatewayService.
+
+## Running Backend in Docker
+* Run three separate terminals for each service.
+
+* Run ./gradlew or gradle build or gradlew.bat in terminal before trying to build the image(Make sure Docker Daemon is running in the background)
+
+* Then build the docker images via docker build -t [IMAGE_NAME] .
+
+* Then try to run it via docker run [IMAGE_NAME]
