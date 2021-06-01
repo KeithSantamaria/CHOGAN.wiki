@@ -1,1 +1,0 @@
-This page is to explain start up info
