@@ -16,4 +16,4 @@ For backend, run each individual main in ProjectService, UserService, and Gatewa
 
 * Then build the docker images via `docker build -t [IMAGE_NAME] .` Be aware of the of the period as the last arg! (Be sure when running the docker build to be in the proper service directory.)
 
-* Then try to run it via docker run [IMAGE_NAME]
+* Then try to run it via `docker run [IMAGE_NAME]`
