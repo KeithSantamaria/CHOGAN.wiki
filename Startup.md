@@ -14,6 +14,6 @@ For backend, run each individual main in ProjectService, UserService, and Gatewa
 
 * Run `./gradlew` or `gradle build` or `gradlew.bat` in terminal before trying to build the image(Make sure Docker Daemon is running in the background)
 
-* Then build the docker images via `docker build -t [IMAGE_NAME]` .
+* Then build the docker images via `docker build -t [IMAGE_NAME] .` Be aware of the of the period as the last arg!
 
 * Then try to run it via docker run [IMAGE_NAME]
