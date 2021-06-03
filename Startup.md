@@ -4,9 +4,6 @@ The following page will have all current information on what is needed to get th
 
 ## Installation
 ### To actually get the code on your computer you will need the following:
-
-***
-
 * [Git: This links to the installation guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * Some sort of terminal
     Windows
@@ -19,17 +16,11 @@ The following page will have all current information on what is needed to get th
 
 ### To later run the program you will need a few other things installed:
 
-***
-
 * We recommend installing an IDE intended for Java to run the backend parts of the project.  [We used IntelliJ community edition. Here is the link to download](https://www.jetbrains.com/idea/download/)
     * You can run all of the java parts via a terminal, but it requires mores steps: [EDIT LATER]
-
 * To run the frontend website, all you really need is some text editor and a terminal, but we recommend using [VSCode](https://code.visualstudio.com/Download) since it has all of that and some other tools.
 * We use [MongoDB](https://www.mongodb.com/try/download) to persist our data, so ensure you have that on your system to run it locally. 
 
-
-
-***
 ### To actually get the code on your machine:
 
 Once you have the above tools, on your terminal navigate to the location where you want to store the project and type the following command: 
